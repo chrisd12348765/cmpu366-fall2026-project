@@ -1,0 +1,226 @@
+\documentclass[11pt]{article}
+\usepackage[preprint]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+
+\title{Decoding Collaborative Communication: How Conversation History Affects Dialogue Act Classification in Cooperative Games}
+\author{Christian Davidson}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The usage of short words like ``okay'' or ``yeah'' varies according to the context and therefore it is difficult to classify the dialogue acts without considering the context. In this paper, I investigate if using the previous context can help the Qwen3.8-27B prompted language model generate GPT-4o's dialogue act classification results for 600 utterances of the Portal Dialogue Corpus better than either having no context or having an approximately equivalent length of context from a different pair of players. Using real context improves the macro-F1 score from 0.399 to 0.475 whereas using unrelated context does not improve (0.383), which suggests that it is the content that helps. The improvement is mainly on responsive acts like Commit and Rejection. Further refining the definition of dialogue acts in the prompt improved the performance on Commit and Justification but degraded Acknowledgement, and the difference between real and unrelated contexts remained roughly constant.
+\end{abstract}
+
+\section{Introduction}
+
+The communication between players while working on a puzzle is very short. The median length of an utterance in the Portal Dialogue Corpus \citep{tomlin2025} is three words and the same word can have various meanings. For example, if Orange says ``Maybe we put them on top of the box, and then we stand on them'' and Blue replies ``Okay,'' which means Blue agrees with the solution, this reply is classified as Commit. If Blue says that a portal is ``just a way to get from one place to another'' and Orange answers ``Okay,'' which means Orange understood the explanation, this answer is classified as Acknowledgement. A dialogue act is the action performed by a speaker through an utterance \citep{austin1962}. In the case of such utterances the dialogue act is determined by the context.
+
+This paper investigates if a large language model without any task specific training can perform dialogue act classification better with the prior conversation and if there is any effect due to the conversation or just due to the length of the prompt. For this purpose I have used Qwen3.8-27B \citep{qwen2026} to classify the same 600 utterances in three ways: with only the utterance (none), with the five utterances preceding the utterance (true) and with five utterances of similar length but from another pair of players at the same level of the game (donor). The latter case is used to control for the length and type of conversation and thus the difference between true and donor would indicate the effect of the conversation. I hypothesize that true will be better than none and donor.
+
+The true history gives an increase of 0.076 for macro-F1 compared to no history and 0.092 compared to donor (both 95\% intervals are positive) while there was no clear improvement for donor compared to no history. Most of the improvements are on responsive acts. Using another prompt with redefined act definitions to make some similar acts clearer gave better results for Commit and Justification but worse for Acknowledgement and did not change much the difference between true and donor history. I also discuss negative effects of history such as treating an utterance as being a response to the previous utterance when this is not the case.
+
+\section{Related Work}
+
+\paragraph{Context in dialogue-act classification.}
+The use of context in dialogue act tagging was introduced in early statistical approaches: \citet{stolcke2000} used the content of the utterance and a sequence model of probable acts in Switchboard. The performance of neural classifiers using previous utterances was better than using just the utterance \citep{lee2016, raheja2019}. Their training data consists of thousands of annotated utterances from their respective corpora. My question is if this also holds for a general model which only uses definitions.
+
+\paragraph{Language models as dialogue-act labelers.}
+\citet{qamar2025} showed that prompted LLMs were not as good as small trained models for fine-grained dialogue acts and often did not take into account the proper context. \citet{zhangwang2025} improved the performance of LLMs for dialogue acts through better description of categories, hierarchical classification and feedback during the process. \citet{conrad2026} evaluated prompted and fine tuned GPT-4o against trained classifiers for speech acts and proposed to explore different amounts of context for the model in further research. I explore changing the context and also study the impact of changes in definition independently keeping everything else constant.
+
+\paragraph{Does a model use its history?}
+\citet{sankar2019} have done an experiment where they perturb the history of dialogues used in neural dialogue systems and show that the systems are not very sensitive to such perturbations. My donor condition is also a similar perturbation of the history but with real conversations from the same level of the game which are fluent and relevant but mismatched.
+
+\paragraph{The Portal Dialogue Corpus.}
+\citet{tomlin2025} have recorded 18 pairs of players in the cooperative game of Portal 2 and made available the conversations with acts annotated by GPT-4o \citep{openai2024} using the conversation history at the time of annotation. \citet{brutti2026} analyzed the data for short utterances like ``oh'' and ``mm-hm'' as grounding moves. To the best of my knowledge there is no analysis of the influence of the conversation history on model labeling of this dataset.
+
+\section{Data and Methods}
+
+\subsection{Corpus and reference labels}
+There are 153 transcripts (one for each pair, course and level) containing 24,573 rows. There are 214 empty/placeholder rows which are removed leaving 24,359 utterances. Most utterances are annotated by GPT-4o with one or more discursive acts. 90\% of the utterances have exactly one act. I consider only the utterances with a single act and exclude Not Enough Information giving me twelve acts (Appendix~\ref{sec:prompts}) which serve as my reference. These are not human annotations. According to \citet{tomlin2025} average Cohen's $\kappa$ \citep{cohen1960} for agreement between GPT-4o and four human annotators on discursive acts is 0.28 compared to 0.58 for the text-only human annotators. For an estimate of label acceptability I manually inspected 100 randomly chosen evaluation examples (from the first 300) including their history and target and found 86 of the given labels acceptable. Nine transcripts cannot be used as targets since either there were no explanations available (one transcript) or too many explanations refer to content from other rows indicating incorrect row assignment (eight transcripts).
+
+\subsection{Items and history conditions}
+I divide the data by pairs so that there is no overlap between the evaluation and tuning sets: three pairs for piloting and fifteen for evaluation. Within each pair, I randomly order the possible utterances into a list and select the targets sequentially. The history of a target is defined as the five utterances in the transcript which most recently finished at or before the target started. This is done using finish time since about a quarter of the utterances begin before the prior utterance finishes. Using five utterances gives a reasonably brief history while looking back a median of 9.0 seconds prior to the target. The donor for a target is the five utterance window preceding a randomly selected utterance from a different pair in the same split with the same course and level and where the number of Qwen tokens is within 20\% of the actual history. Targets without a valid donor window are ignored. There are 40 targets per pair in the evaluation set (totaling 600 targets of which 426 are five words or less). Initially this was 20 per pair but once the two prompts had been applied to these 300 targets I increased it to 40 to get more examples of rare acts. Since the ordering and donor seed are fixed the initial 20 per pair remain the same (\S\ref{sec:results}). The three pilot pairs give 30 targets for testing the prompt and parser and a tuning set of 313 targets (up to nine of each act per pair, including the pilot targets).
+
+\subsection{Model and prompts}
+The Qwen3.8-27B model \citep{qwen2026} is used here (quantized to 4 bits using Unsloth's UD-Q4\_K\_M\footnote{\url{https://huggingface.co/unsloth/Qwen3.8-27B-GGUF}} to be able to run locally on a single GPU with llama.cpp\footnote{\url{https://github.com/ggml-org/llama.cpp}, build b654-d222767.} via llama-swap\footnote{\url{https://github.com/mostlygeek/llama-swap}}). Generation settings are greedy decoding (max 16 tokens, temperature 0) with thinking disabled. The prompt consists of a system prompt containing descriptions of the twelve acts and a request to output just one act name, followed by the user prompt which contains the context (``Speaker: text'') and the target. Only responses consisting of exactly one act name are considered valid (all 3,600 responses were).
+
+The original prompt is based on the act descriptions given by \citet{tomlin2025}. In its output, Commit was mostly predicted as Acknowledgement and Justification was not ever predicted. Therefore, the prompt was changed: in the revised prompt, eight act descriptions describe how an act differs from its closest neighbor (see Appendix~\ref{sec:prompts}), e.g., Commit ``accepts a request, offer, or plan the partner has just made'' while Acknowledgement indicates that something has been received ``without taking anything on''. Different versions were tested on the tuning data, keeping the version with the best average macro-F1 score across all three settings (original prompt = 0.447; revised prompt = 0.501), which was used for a single test on the evaluation data. Since the target acts for correction were chosen among the errors generated by the original prompt during evaluation, the revised prompt can be seen as a secondary experiment.
+
+\subsection{Evaluation}
+The primary measure is the macro-F1 for the twelve acts which is an unweighted average of F1 for each act \citep{vanrijsbergen1979} thus giving equal weight to uncommon acts like Rejection and common ones like Expressive. In addition, I give the accuracy, the macro-F1 for utterances containing five words or less and a majority classifier which always predicts the most frequent pilot class (Expressive). Because the data points are not independent within pairs, confidence intervals are computed using a paired bootstrap method \citep{efron1979, koehn2004, field2007} where the fifteen pairs are bootstrapped (sampled with replacement) 10,000 times and the two classifiers evaluated on each sample; the central 95\% of their differences form the interval. For macro-F1 on a given bootstrap sample only those acts present in its labels are averaged. This work was done using pandas, NumPy, scikit-learn and matplotlib \citep{mckinney2010, harris2020, pedregosa2011, hunter2007}.
+
+\section{Results}
+\label{sec:results}
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{llccc}
+\toprule
+Prompt & History & Macro-F1 & Acc. & Short \\
+\midrule
+\multicolumn{2}{l}{Majority (Expressive)} & .034 & .257 & .040 \\
+\midrule
+Original & none & .399 & .530 & .383 \\
+ & true & .475 & .562 & .493 \\
+ & donor & .383 & .513 & .372 \\
+\midrule
+Revised & none & .438 & .530 & .446 \\
+ & true & .497 & .558 & .517 \\
+ & donor & .405 & .502 & .381 \\
+\bottomrule
+\end{tabular}
+\caption{Scores on the 600 evaluation items. ``Short'' is macro-F1 on the 426 items of five words or fewer.}
+\label{tab:scores}
+\end{table}
+
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{p{0.25\textwidth}p{0.16\textwidth}lll}
+\toprule
+Last line of the true history & Target & Released & Original prompt & Revised prompt \\
+ & & & none / true / donor & none / true / donor \\
+\midrule
+Orange: Maybe we put them on top of the box, and then we stand on them. & Blue: Okay. & Commit & Ack / Commit / Ack & Commit / Commit / Commit \\
+Blue: It's just a way to get from one place to another. & Orange: Okay. & Ack & Ack / Ack / Ack & Commit / Commit / Commit \\
+Blue: Oh, there's this thing. & Orange: Oh, you did-- did you launch a portal? & RfI & RfI / RfC / RfI & RfC / RfC / RfI \\
+\bottomrule
+\end{tabular}
+\caption{Examples from the evaluation set. Ack = Acknowledgement, RfI = Request for Information, RfC = Request for Clarification. The full five-line histories are printed in the code notebooks.}
+\label{tab:examples}
+\end{table*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/history-effect.pdf}
+\caption{Differences in macro-F1 between history conditions, with 95\% intervals from 10,000 resamples of the fifteen pairs.}
+\label{fig:effect}
+\end{figure}
+
+Table~\ref{tab:scores} shows the results and Figure~\ref{fig:effect} the differences. For the original prompt the true history improves macro-F1 by 0.076 compared to no history (95\% interval 0.029 to 0.114) and by 0.092 compared to the donor (0.059 to 0.114). The donor does not clearly improve compared to no history (0.016 worse, $-$0.065 to 0.027). The improvement of the true history is stronger for shorter utterances (0.493 vs 0.383 with no history). The improvement in accuracy is smaller (0.530 to 0.562) than in macro-F1 since the improvements are on rare acts. Removing one pair at a time the true-donor difference is always between 0.084 and 0.099, thus no single pair is responsible for this. For the 300 additional items which were added after the first results (new targets from the same pairs) the true history improved over no history by 0.085 (0.023 to 0.141) and over the donor by 0.118 (0.054 to 0.167).
+
+The revised prompt improved macro-F1 for all three cases (0.039, 0.022 and 0.021) but not accuracy. For the added items the improvement is lower (0.023, 0.013 and 0.019). The true-donor difference is almost the same for the two prompts (0.092; change 0.000, $-$0.039 to 0.036) while the true-none difference decreases from 0.076 to 0.059 due to the better performance of the revised prompt without history. The revised definitions shift rather than reduce errors between acts (\S\ref{sec:analysis}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/per-act.pdf}
+\caption{F1 for each act under the original prompt, by history condition. Item counts are in parentheses; Table~\ref{tab:per-act} in Appendix~\ref{sec:per-act} has the scores.}
+\label{fig:per-act}
+\end{figure}
+
+Figure~\ref{fig:per-act} shows where history helps. The biggest improvements come from Commit (from 0.08 without history to 0.27 with true history), Rejection (from 0.38 to 0.62 but only six items), Confirmation/Status Marker (from 0.26 to 0.41) and Speculation (from 0.28 to 0.36). Not all of these are present in the donor which is actually inferior to no history in Rejection and Speculation. Acts which are easy to identify like Request for Information and Directive are not affected much.
+
+\section{Analysis}
+\label{sec:analysis}
+Counts in this section are for the original prompt unless the revised prompt is named.
+
+\paragraph{History helps acts that answer the partner.}
+Commit and Rejection can be responses to a proposal made by the other party. So if the model sees no proposal then saying ``Okay.'' or ``yep'' looks like an Acknowledgement and indeed 38 of the 44 Commits were classified without history as such. Table~\ref{tab:examples} shows the example given in the introduction where without history or with the donor Qwen classifies Blue's ``Okay.'' as Acknowledgement but with the true history (which has Orange's proposal at the end) as Commit. However, even with the true history 34 of the 44 Commits were classified as Acknowledgement.
+
+\paragraph{History also misleads.}
+Against no history the true history converted 47 wrong answers to correct and 28 correct answers to incorrect. The donor converted 24 incorrect to correct and 34 correct to incorrect. More than half of the incorrect conversions in the true history (15 of 28) were to one of three types of response to a previous statement (Request for Clarification, Acknowledgement or Commit). For instance, in the final case in Table~\ref{tab:examples}, Orange's question ``did you launch a portal?'' follows Blue's ``Oh, there's this thing'' and with history was classified by Qwen as a Request for Clarification instead of a Request for Information. There are some debatable cases such as Orange's ``My bad.'' in response to ``don't jump down'' which could be seen as an acknowledgement as well as the Expressive classification by GPT-4o.
+
+\paragraph{The revised definitions change the default.}
+The revised prompt made the model produce Commit more often which improved its F1 to 0.48 without history. However, this was achieved by altering the default interpretation of ``okay'' for the model (without history 40 out of 80 Acknowledgements were interpreted as Commit such as the second ``Okay.'' in Table~\ref{tab:examples}). Similarly for Justification, in each condition with the original prompt, Qwen classified 18 out of 26 Justifications as Assertion perhaps because justification is also a statement on the game. With the revised prompt Justification improved only to 0.13 with true history.
+
+\paragraph{Label noise.}
+Some disagreements may reflect errors in the reference labels. I rejected 14 of 100 released labels in my check, and GPT-4o labeled with the history in view, so the true condition is also the one closest to how the references were made.
+
+
+\section{Future Work}
+It is unclear if Qwen's benefit from history is due to mimicking GPT-4o. This could be investigated by having multiple annotators annotate the utterances without access to GPT-4o annotations. The true-minus-none and true-minus-donor gains of Qwen can be scored against the human and GPT-4o annotations. If Qwen's gain relative to human annotations is lower this may indicate mimicry. Another interesting question is whether the utterances that are improved by history are those where there is disagreement between GPT-4o and the humans. This is left for future work as it requires a lot of annotation (multiple annotators on hundreds of utterances).
+
+\section{Conclusion}
+The effect of providing Qwen3.8-27B five utterances prior to the target was an increase of 0.076 in macro-F1 compared to no history and 0.092 compared to a length matched history from a different pair which itself did not show improvement. This suggests that the improvement is due to the information in the history and mainly for acts like Commit which involve a response to the other party. The redefinition of acts helped Commit and Justification but hurt Acknowledgement and did not remove the need for history to distinguish between a committing ``okay'' and an acknowledgement.
+
+\section*{Limitations}
+There are fifteen player pairs in the evaluation thus the intervals are wide and the number of samples for per act scores like Rejection (6 items) is small. Reference labels were taken from GPT-4o which had poor agreement with humans compared to inter-human agreement \citep{tomlin2025}. In my check, the label I saw before evaluating was GPT-4o's, so this is not an independent agreement measure. GPT-4o used history in its labeling so some of the improvement in the true case might be due to agreement with GPT-4o's interpretation of the dialogue. The donor has similar length and setting to the true history but does not preserve the order of turns between history and target thus it is only a partial control for additional text. Only one model with greedy decoding and two different phrasings of the prompt are tested here. There can be differences with other models or phrasings. The history is always five utterances of text. Players have access to the game as well and there is a lot of discussion about objects in the game which would not be present in a history window. The revised prompt focuses on acts chosen from errors in the original prompt evaluation. Several versions of the prompt were evaluated on the same tuning set. The evaluation set was expanded after initial evaluation; the added-items check deals with this point. The prompt comparison is only exploratory.
+
+\section*{Ethical Considerations}
+The Portal Dialogue Corpus was collected by \citet{tomlin2025}. The study was approved by the IRB and subjects have given their consent and received payment for participation. Personal information in the data has been anonymized in the transcripts. I am using only the available transcripts and labels which are provided publicly. The examples presented here are taken from the public release. As the reference labels are generated by a model, scores favor conformity to the model even if the model is biased. They are therefore not indicative of actual usage of dialogue acts. Dialogue act classification can be applied to monitor communication between players or colleagues but this work only considers analysis of a research corpus gathered with subject consent. The experiments are performed on a single GPU on a local machine.
+I used AI assistants (Claude Code and OpenAI Codex) for code assistance, review, and editing.
+
+\bibliography{custom}
+
+\appendix
+\renewcommand{\dbltopfraction}{0.95}   % lets both appendix tables sit above the appendix text
+
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{p{0.17\textwidth}p{0.33\textwidth}p{0.42\textwidth}}
+\toprule
+Act & Original \citep{tomlin2025} & Revised \\
+\midrule
+Acknowledgement & Confirms or acknowledges a previous utterance. & Shows the partner that their message was heard or understood, without taking anything on. \\
+Assertion & Describes the world state or game environment. & States an observation about the puzzle or a fact about how it works. \\
+Commit & Accepts a previous request or offer. & Accepts a request, offer, or plan the partner has just made. A short ``okay'' or ``yeah'' counts when it answers one. \\
+Confirmation/ Status Marker & Signals task completion or status change. & Updates the partner on how the task is going, what's underway or finished, or whether the players are ready. \\
+Directive & A request or command for action. & Asks or tells the partner to take an action. A polite question can still ask someone to act. \\
+Justification & Elaborates on a previous utterance by providing reasoning. & Explains a move or claim by giving its reason, purpose, or a detail that helps the partner understand it. The explanation can come in a follow-up. \\
+Offer/Option & The utterance includes a suggestion, proposal, or option. & Puts forward something the players could do for the partner to consider. A hedged plan (``maybe you could...'') is still an offer. \\
+Speculation & A guess or hypothesis about the game state. & Ventures a guess about what's true or how the puzzle works. \\
+\midrule
+Expressive & \multicolumn{2}{p{0.77\textwidth}}{The utterance expresses an emotional reaction, interjection, or spontaneous emotional vocalization that is not part of task-related reasoning, but still contributes socially or emotionally to the interaction. This captures non-strategic emotional outbursts such as frustration, surprise, laughter, or celebration, that aren't evaluative (like ``great job'') or affectively reasoned.} \\
+Rejection & \multicolumn{2}{l}{Disagrees with or rejects a previous utterance.} \\
+Req.\ for Clarification & \multicolumn{2}{l}{Seeks to resolve ambiguity about a previous utterance.} \\
+Req.\ for Information & \multicolumn{2}{l}{A request for new details about the game.} \\
+\bottomrule
+\end{tabular}
+\caption{Act descriptions in the two prompts. The last four are the same in both.}
+\label{tab:definitions}
+
+\vspace{1.5em}
+
+\centering
+\small
+\begin{tabular}{lrcccccc}
+\toprule
+ & & \multicolumn{3}{c}{Original prompt} & \multicolumn{3}{c}{Revised prompt} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Act & Items & none & true & donor & none & true & donor \\
+\midrule
+Expressive & 154 & .68 & .70 & .65 & .70 & .69 & .65 \\
+Directive & 90 & .73 & .75 & .69 & .72 & .73 & .67 \\
+Acknowledgement & 80 & .52 & .54 & .54 & .29 & .49 & .44 \\
+Request for Information & 64 & .82 & .80 & .80 & .80 & .78 & .77 \\
+Confirmation/Status Marker & 45 & .26 & .41 & .32 & .29 & .40 & .38 \\
+Commit & 44 & .08 & .27 & .08 & .48 & .44 & .37 \\
+Offer/Option & 33 & .46 & .54 & .52 & .55 & .57 & .51 \\
+Assertion & 28 & .24 & .31 & .21 & .29 & .35 & .22 \\
+Justification & 26 & .00 & .00 & .00 & .00 & .13 & .07 \\
+Request for Clarification & 16 & .35 & .41 & .38 & .39 & .42 & .38 \\
+Speculation & 14 & .28 & .36 & .15 & .36 & .35 & .14 \\
+Rejection & 6 & .38 & .62 & .27 & .38 & .62 & .27 \\
+\bottomrule
+\end{tabular}
+\caption{F1 for each act on the 600 evaluation items.}
+\label{tab:per-act}
+\end{table*}
+
+\section{Prompts}
+\label{sec:prompts}
+The system prompt template is the same in every condition:
+
+\begin{quote}\small
+You will read one utterance from a conversation between two players, Blue and Orange, who are solving a cooperative puzzle in the video game Portal 2. Classify the utterance's dialogue act: what the speaker is doing with it.\\[2pt]
+Categories:\\
+- \emph{Act}: \emph{description} (one line per act)\\[2pt]
+Reply with exactly one category name from the list and nothing else.
+\end{quote}
+
+\noindent The user message is ``Utterance to label:'' and the target is given as ``Speaker: text''. For the true and donor cases there is also a ``Conversation so far:'' before the five previous utterances which are in the form ``Speaker: text''. Descriptions of the acts can be found in Table~\ref{tab:definitions}. The acts in the prompts are listed alphabetically. For the acts Expressive, Rejection, Request for Clarification and Request for Information the description from \citet{tomlin2025} is used in both prompts.
+
+\section{Per-act F1 for both prompts}
+\label{sec:per-act}
+Table~\ref{tab:per-act} gives the F1 of every act under both prompts and all three history conditions.
+
+\end{document}

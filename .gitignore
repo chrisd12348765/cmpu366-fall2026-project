@@ -1,0 +1,17 @@
+.claude/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+data/annotated_transcripts/
+data/pilot.jsonl
+data/dev.jsonl
+data/eval.jsonl
+data/token-cache.json
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out

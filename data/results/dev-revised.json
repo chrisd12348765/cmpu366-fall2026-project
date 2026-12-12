@@ -1,0 +1,198 @@
+{
+ "split": "dev",
+ "items": 313,
+ "scores": {
+  "original none": {
+   "macro-F1": 0.4336027730286789,
+   "accuracy": 0.46325878594249204,
+   "macro-F1, 5 words or fewer": 0.41360711886074203
+  },
+  "original true": {
+   "macro-F1": 0.46929114887646034,
+   "accuracy": 0.48562300319488816,
+   "macro-F1, 5 words or fewer": 0.45374405059414546
+  },
+  "original donor": {
+   "macro-F1": 0.4392937329667252,
+   "accuracy": 0.46006389776357826,
+   "macro-F1, 5 words or fewer": 0.42428483649967524
+  },
+  "revised none": {
+   "macro-F1": 0.4963928978533163,
+   "accuracy": 0.5111821086261981,
+   "macro-F1, 5 words or fewer": 0.46854749182647737
+  },
+  "revised true": {
+   "macro-F1": 0.5240895175981323,
+   "accuracy": 0.5207667731629393,
+   "macro-F1, 5 words or fewer": 0.5207399280675143
+  },
+  "revised donor": {
+   "macro-F1": 0.48359419367516604,
+   "accuracy": 0.4792332268370607,
+   "macro-F1, 5 words or fewer": 0.4769692839664377
+  }
+ },
+ "per act": {
+  "Commit": {
+   "original none": 0.0,
+   "original true": 0.17647058823529413,
+   "original donor": 0.13333333333333333,
+   "revised none": 0.49411764705882355,
+   "revised true": 0.4745762711864407,
+   "revised donor": 0.42424242424242425,
+   "items": 27
+  },
+  "Request for Information": {
+   "original none": 0.7843137254901961,
+   "original true": 0.7755102040816326,
+   "original donor": 0.7058823529411765,
+   "revised none": 0.7916666666666666,
+   "revised true": 0.782608695652174,
+   "revised donor": 0.6956521739130435,
+   "items": 27
+  },
+  "Offer/Option": {
+   "original none": 0.5217391304347826,
+   "original true": 0.5882352941176471,
+   "original donor": 0.5652173913043478,
+   "revised none": 0.6666666666666666,
+   "revised true": 0.7037037037037037,
+   "revised donor": 0.6530612244897959,
+   "items": 27
+  },
+  "Expressive": {
+   "original none": 0.6984126984126984,
+   "original true": 0.6779661016949152,
+   "original donor": 0.6785714285714286,
+   "revised none": 0.6571428571428571,
+   "revised true": 0.6666666666666666,
+   "revised donor": 0.6440677966101694,
+   "items": 27
+  },
+  "Directive": {
+   "original none": 0.7241379310344828,
+   "original true": 0.75,
+   "original donor": 0.7017543859649122,
+   "revised none": 0.7692307692307693,
+   "revised true": 0.7692307692307693,
+   "revised donor": 0.7307692307692307,
+   "items": 27
+  },
+  "Assertion": {
+   "original none": 0.3132530120481928,
+   "original true": 0.36585365853658536,
+   "original donor": 0.37362637362637363,
+   "revised none": 0.36619718309859156,
+   "revised true": 0.3684210526315789,
+   "revised donor": 0.35294117647058826,
+   "items": 27
+  },
+  "Confirmation/Status Marker": {
+   "original none": 0.13793103448275862,
+   "original true": 0.4117647058823529,
+   "original donor": 0.3125,
+   "revised none": 0.32432432432432434,
+   "revised true": 0.46511627906976744,
+   "revised donor": 0.3902439024390244,
+   "items": 27
+  },
+  "Acknowledgement": {
+   "original none": 0.4107142857142857,
+   "original true": 0.4380952380952381,
+   "original donor": 0.41904761904761906,
+   "revised none": 0.2641509433962264,
+   "revised true": 0.4,
+   "revised donor": 0.3582089552238806,
+   "items": 27
+  },
+  "Justification": {
+   "original none": 0.06896551724137931,
+   "original true": 0.06896551724137931,
+   "original donor": 0.06666666666666667,
+   "revised none": 0.06896551724137931,
+   "revised true": 0.24242424242424243,
+   "revised donor": 0.18181818181818182,
+   "items": 27
+  },
+  "Speculation": {
+   "original none": 0.48,
+   "original true": 0.4230769230769231,
+   "original donor": 0.45614035087719296,
+   "revised none": 0.5,
+   "revised true": 0.4489795918367347,
+   "revised donor": 0.49056603773584906,
+   "items": 27
+  },
+  "Request for Clarification": {
+   "original none": 0.4186046511627907,
+   "original true": 0.35555555555555557,
+   "original donor": 0.23809523809523808,
+   "revised none": 0.4090909090909091,
+   "revised true": 0.3673469387755102,
+   "revised donor": 0.2608695652173913,
+   "items": 27
+  },
+  "Rejection": {
+   "original none": 0.6451612903225806,
+   "original true": 0.6,
+   "original donor": 0.6206896551724138,
+   "revised none": 0.6451612903225806,
+   "revised true": 0.6,
+   "revised donor": 0.6206896551724138,
+   "items": 16
+  }
+ },
+ "differences": {
+  "revised - original, none": {
+   "difference": 0.06279012482463742,
+   "CI low": 0.029334538341796224,
+   "CI high": 0.08787394064483839
+  },
+  "revised - original, true": {
+   "difference": 0.05479836872167193,
+   "CI low": 0.023806625473292153,
+   "CI high": 0.11618255669339256
+  },
+  "revised - original, donor": {
+   "difference": 0.04430046070844085,
+   "CI low": 0.038270354628545666,
+   "CI high": 0.05658123645240404
+  },
+  "change in true - donor": {
+   "difference": 0.010497908013231083,
+   "CI low": -0.02169155077138102,
+   "CI high": 0.05960132024098852
+  },
+  "original: true - none": {
+   "difference": 0.03568837584778145,
+   "CI low": -0.026913988001449285,
+   "CI high": 0.11412374111906382
+  },
+  "original: donor - none": {
+   "difference": 0.005690959938046303,
+   "CI low": -0.008034209397936198,
+   "CI high": 0.014610517135984047
+  },
+  "original: true - donor": {
+   "difference": 0.029997415909735148,
+   "CI low": -0.019308860722522914,
+   "CI high": 0.09951322398307977
+  },
+  "revised: true - none": {
+   "difference": 0.027696619744815965,
+   "CI low": -0.033882962495494384,
+   "CI high": 0.10859582825055974
+  },
+  "revised: donor - none": {
+   "difference": -0.012798704178150266,
+   "CI low": -0.04383159608395276,
+   "CI high": 0.030774155038860995
+  },
+  "revised: true - donor": {
+   "difference": 0.04049532392296623,
+   "CI low": 0.009948633588458378,
+   "CI high": 0.07782167321169875
+  }
+ }
+}

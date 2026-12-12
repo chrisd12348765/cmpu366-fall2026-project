@@ -1,0 +1,600 @@
+{"id": "S01C1L2R0157", "raw": "Offer/Option"}
+{"id": "S01C1L5R0013", "raw": "Expressive"}
+{"id": "S01C1L2R0063", "raw": "Expressive"}
+{"id": "S01C1L6R0063", "raw": "Directive"}
+{"id": "S01C1L2R0162", "raw": "Expressive"}
+{"id": "S01C1L2R0135", "raw": "Directive"}
+{"id": "S01C1L2R0122", "raw": "Assertion"}
+{"id": "S01C1L5R0043", "raw": "Assertion"}
+{"id": "S01C1L6R0070", "raw": "Assertion"}
+{"id": "S01C1L5R0051", "raw": "Directive"}
+{"id": "S01C1L6R0012", "raw": "Acknowledgement"}
+{"id": "S01C1L2R0097", "raw": "Directive"}
+{"id": "S01C1L5R0038", "raw": "Expressive"}
+{"id": "S01C1L2R0153", "raw": "Expressive"}
+{"id": "S01C1L6R0024", "raw": "Rejection"}
+{"id": "S01C1L2R0010", "raw": "Request for Information"}
+{"id": "S01C1L2R0166", "raw": "Acknowledgement"}
+{"id": "S01C1L6R0028", "raw": "Acknowledgement"}
+{"id": "S01C1L2R0168", "raw": "Expressive"}
+{"id": "S01C1L5R0083", "raw": "Directive"}
+{"id": "S02C1L4R0220", "raw": "Request for Information"}
+{"id": "S02C1L2R0079", "raw": "Request for Information"}
+{"id": "S02C1L1R0108", "raw": "Expressive"}
+{"id": "S02C1L5R0095", "raw": "Request for Clarification"}
+{"id": "S02C1L2R0242", "raw": "Assertion"}
+{"id": "S02C1L1R0100", "raw": "Directive"}
+{"id": "S02C1L2R0121", "raw": "Request for Information"}
+{"id": "S02C1L5R0137", "raw": "Expressive"}
+{"id": "S02C1L2R0277", "raw": "Request for Information"}
+{"id": "S02C1L1R0039", "raw": "Directive"}
+{"id": "S02C1L5R0156", "raw": "Request for Information"}
+{"id": "S02C1L4R0184", "raw": "Request for Information"}
+{"id": "S02C1L4R0162", "raw": "Acknowledgement"}
+{"id": "S02C1L4R0209", "raw": "Directive"}
+{"id": "S02C1L2R0064", "raw": "Expressive"}
+{"id": "S02C1L5R0055", "raw": "Acknowledgement"}
+{"id": "S02C1L1R0091", "raw": "Assertion"}
+{"id": "S02C1L2R0226", "raw": "Acknowledgement"}
+{"id": "S02C1L5R0069", "raw": "Directive"}
+{"id": "S02C1L4R0114", "raw": "Request for Clarification"}
+{"id": "S03C1L1R0051", "raw": "Expressive"}
+{"id": "S03C1L4R0038", "raw": "Acknowledgement"}
+{"id": "S03C1L3R0082", "raw": "Acknowledgement"}
+{"id": "S03C1L3R0163", "raw": "Offer/Option"}
+{"id": "S03C1L4R0131", "raw": "Expressive"}
+{"id": "S03C1L2R0051", "raw": "Acknowledgement"}
+{"id": "S03C1L1R0092", "raw": "Directive"}
+{"id": "S03C1L1R0121", "raw": "Expressive"}
+{"id": "S03C1L5R0088", "raw": "Expressive"}
+{"id": "S03C1L4R0071", "raw": "Acknowledgement"}
+{"id": "S03C1L1R0093", "raw": "Expressive"}
+{"id": "S03C1L2R0086", "raw": "Request for Information"}
+{"id": "S03C1L3R0134", "raw": "Commit"}
+{"id": "S03C1L3R0066", "raw": "Assertion"}
+{"id": "S03C1L5R0020", "raw": "Directive"}
+{"id": "S03C1L5R0128", "raw": "Acknowledgement"}
+{"id": "S03C1L4R0023", "raw": "Offer/Option"}
+{"id": "S03C1L1R0054", "raw": "Expressive"}
+{"id": "S03C1L2R0021", "raw": "Assertion"}
+{"id": "S03C1L3R0126", "raw": "Acknowledgement"}
+{"id": "S04C1L5R0019", "raw": "Expressive"}
+{"id": "S04C1L5R0027", "raw": "Acknowledgement"}
+{"id": "S04C1L4R0078", "raw": "Assertion"}
+{"id": "S04C1L6R0039", "raw": "Acknowledgement"}
+{"id": "S04C3L1R0015", "raw": "Offer/Option"}
+{"id": "S04C1L6R0080", "raw": "Commit"}
+{"id": "S04C3L1R0037", "raw": "Directive"}
+{"id": "S04C1L1R0025", "raw": "Acknowledgement"}
+{"id": "S04C1L4R0040", "raw": "Assertion"}
+{"id": "S04C3L1R0040", "raw": "Expressive"}
+{"id": "S04C1L2R0035", "raw": "Directive"}
+{"id": "S04C3L2R0059", "raw": "Acknowledgement"}
+{"id": "S04C3L1R0076", "raw": "Acknowledgement"}
+{"id": "S04C1L3R0049", "raw": "Assertion"}
+{"id": "S04C1L3R0094", "raw": "Acknowledgement"}
+{"id": "S04C1L3R0070", "raw": "Acknowledgement"}
+{"id": "S04C1L2R0030", "raw": "Expressive"}
+{"id": "S04C1L2R0057", "raw": "Acknowledgement"}
+{"id": "S04C1L6R0008", "raw": "Directive"}
+{"id": "S04C1L2R0073", "raw": "Assertion"}
+{"id": "S06C1L3R0028", "raw": "Acknowledgement"}
+{"id": "S06C1L6R0017", "raw": "Directive"}
+{"id": "S06C1L1R0197", "raw": "Acknowledgement"}
+{"id": "S06C1L1R0082", "raw": "Request for Clarification"}
+{"id": "S06C1L6R0127", "raw": "Directive"}
+{"id": "S06C1L2R0105", "raw": "Acknowledgement"}
+{"id": "S06C1L6R0108", "raw": "Offer/Option"}
+{"id": "S06C1L2R0113", "raw": "Expressive"}
+{"id": "S06C1L3R0048", "raw": "Expressive"}
+{"id": "S06C1L4R0204", "raw": "Offer/Option"}
+{"id": "S06C1L4R0260", "raw": "Acknowledgement"}
+{"id": "S06C1L2R0044", "raw": "Acknowledgement"}
+{"id": "S06C1L4R0212", "raw": "Acknowledgement"}
+{"id": "S06C1L6R0136", "raw": "Assertion"}
+{"id": "S06C1L4R0220", "raw": "Directive"}
+{"id": "S06C1L4R0009", "raw": "Acknowledgement"}
+{"id": "S06C1L6R0059", "raw": "Request for Information"}
+{"id": "S06C1L3R0205", "raw": "Request for Information"}
+{"id": "S06C1L3R0138", "raw": "Directive"}
+{"id": "S06C1L1R0040", "raw": "Acknowledgement"}
+{"id": "S07C1L3R0073", "raw": "Acknowledgement"}
+{"id": "S07C1L5R0078", "raw": "Request for Information"}
+{"id": "S07C1L6R0136", "raw": "Assertion"}
+{"id": "S07C1L5R0098", "raw": "Expressive"}
+{"id": "S07C1L4R0209", "raw": "Acknowledgement"}
+{"id": "S07C1L3R0288", "raw": "Acknowledgement"}
+{"id": "S07C1L6R0130", "raw": "Expressive"}
+{"id": "S07C1L3R0157", "raw": "Expressive"}
+{"id": "S07C1L1R0158", "raw": "Expressive"}
+{"id": "S07C1L3R0091", "raw": "Expressive"}
+{"id": "S07C1L1R0107", "raw": "Expressive"}
+{"id": "S07C1L4R0193", "raw": "Assertion"}
+{"id": "S07C1L3R0229", "raw": "Expressive"}
+{"id": "S07C1L4R0142", "raw": "Directive"}
+{"id": "S07C1L5R0087", "raw": "Expressive"}
+{"id": "S07C1L3R0268", "raw": "Request for Information"}
+{"id": "S07C1L6R0099", "raw": "Expressive"}
+{"id": "S07C1L3R0006", "raw": "Expressive"}
+{"id": "S07C1L2R0125", "raw": "Acknowledgement"}
+{"id": "S07C1L4R0117", "raw": "Request for Clarification"}
+{"id": "S08C1L5R0080", "raw": "Acknowledgement"}
+{"id": "S08C1L2R0025", "raw": "Offer/Option"}
+{"id": "S08C3L1R0288", "raw": "Expressive"}
+{"id": "S08C1L6R0086", "raw": "Acknowledgement"}
+{"id": "S08C3L1R0052", "raw": "Expressive"}
+{"id": "S08C1L1R0078", "raw": "Expressive"}
+{"id": "S08C3L1R0231", "raw": "Offer/Option"}
+{"id": "S08C1L2R0031", "raw": "Acknowledgement"}
+{"id": "S08C1L3R0141", "raw": "Assertion"}
+{"id": "S08C1L6R0052", "raw": "Assertion"}
+{"id": "S08C1L5R0078", "raw": "Directive"}
+{"id": "S08C1L2R0058", "raw": "Directive"}
+{"id": "S08C3L1R0143", "raw": "Expressive"}
+{"id": "S08C3L1R0256", "raw": "Expressive"}
+{"id": "S08C1L6R0058", "raw": "Assertion"}
+{"id": "S08C1L2R0046", "raw": "Request for Information"}
+{"id": "S08C1L4R0154", "raw": "Assertion"}
+{"id": "S08C1L5R0090", "raw": "Acknowledgement"}
+{"id": "S08C1L1R0076", "raw": "Acknowledgement"}
+{"id": "S08C1L3R0070", "raw": "Expressive"}
+{"id": "S09C3L1R0251", "raw": "Confirmation/Status Marker"}
+{"id": "S09C3L4R0040", "raw": "Speculation"}
+{"id": "S09C3L4R0167", "raw": "Expressive"}
+{"id": "S09C1L3R0190", "raw": "Acknowledgement"}
+{"id": "S09C1L3R0162", "raw": "Acknowledgement"}
+{"id": "S09C1L2R0043", "raw": "Assertion"}
+{"id": "S09C3L2R0105", "raw": "Assertion"}
+{"id": "S09C1L1R0090", "raw": "Acknowledgement"}
+{"id": "S09C3L1R0306", "raw": "Acknowledgement"}
+{"id": "S09C3L3R0043", "raw": "Directive"}
+{"id": "S09C1L6R0071", "raw": "Request for Clarification"}
+{"id": "S09C1L5R0082", "raw": "Assertion"}
+{"id": "S09C3L3R0209", "raw": "Confirmation/Status Marker"}
+{"id": "S09C3L3R0103", "raw": "Assertion"}
+{"id": "S09C3L4R0225", "raw": "Expressive"}
+{"id": "S09C3L4R0220", "raw": "Expressive"}
+{"id": "S09C3L3R0157", "raw": "Assertion"}
+{"id": "S09C3L4R0283", "raw": "Acknowledgement"}
+{"id": "S09C3L1R0303", "raw": "Assertion"}
+{"id": "S09C3L1R0321", "raw": "Acknowledgement"}
+{"id": "S10C1L3R0007", "raw": "Request for Clarification"}
+{"id": "S10C1L3R0060", "raw": "Acknowledgement"}
+{"id": "S10C1L4R0069", "raw": "Directive"}
+{"id": "S10C3L2R0043", "raw": "Acknowledgement"}
+{"id": "S10C1L2R0108", "raw": "Acknowledgement"}
+{"id": "S10C1L1R0087", "raw": "Expressive"}
+{"id": "S10C1L2R0030", "raw": "Directive"}
+{"id": "S10C1L4R0063", "raw": "Acknowledgement"}
+{"id": "S10C1L4R0126", "raw": "Directive"}
+{"id": "S10C1L4R0096", "raw": "Acknowledgement"}
+{"id": "S10C1L4R0044", "raw": "Expressive"}
+{"id": "S10C1L2R0039", "raw": "Acknowledgement"}
+{"id": "S10C3L1R0029", "raw": "Request for Information"}
+{"id": "S10C1L5R0029", "raw": "Request for Information"}
+{"id": "S10C1L1R0111", "raw": "Acknowledgement"}
+{"id": "S10C3L1R0064", "raw": "Directive"}
+{"id": "S10C3L1R0187", "raw": "Directive"}
+{"id": "S10C1L3R0061", "raw": "Acknowledgement"}
+{"id": "S10C3L1R0034", "raw": "Directive"}
+{"id": "S10C1L2R0023", "raw": "Request for Information"}
+{"id": "S11C3L2R0200", "raw": "Assertion"}
+{"id": "S11C3L1R0115", "raw": "Expressive"}
+{"id": "S11C3L1R0059", "raw": "Request for Information"}
+{"id": "S11C3L2R0109", "raw": "Directive"}
+{"id": "S11C3L2R0339", "raw": "Expressive"}
+{"id": "S11C3L1R0092", "raw": "Assertion"}
+{"id": "S11C1L4R0028", "raw": "Assertion"}
+{"id": "S11C3L2R0164", "raw": "Assertion"}
+{"id": "S11C1L6R0019", "raw": "Acknowledgement"}
+{"id": "S11C3L1R0363", "raw": "Request for Information"}
+{"id": "S11C3L2R0078", "raw": "Directive"}
+{"id": "S11C1L4R0042", "raw": "Acknowledgement"}
+{"id": "S11C3L1R0205", "raw": "Expressive"}
+{"id": "S11C1L4R0008", "raw": "Acknowledgement"}
+{"id": "S11C1L2R0006", "raw": "Request for Information"}
+{"id": "S11C1L6R0092", "raw": "Request for Information"}
+{"id": "S11C3L2R0141", "raw": "Request for Clarification"}
+{"id": "S11C1L5R0073", "raw": "Assertion"}
+{"id": "S11C3L2R0210", "raw": "Acknowledgement"}
+{"id": "S11C3L1R0130", "raw": "Directive"}
+{"id": "S13C1L6R0049", "raw": "Acknowledgement"}
+{"id": "S13C1L1R0059", "raw": "Acknowledgement"}
+{"id": "S13C1L3R0050", "raw": "Offer/Option"}
+{"id": "S13C1L3R0080", "raw": "Assertion"}
+{"id": "S13C1L3R0016", "raw": "Acknowledgement"}
+{"id": "S13C1L2R0086", "raw": "Assertion"}
+{"id": "S13C1L3R0068", "raw": "Acknowledgement"}
+{"id": "S13C1L5R0064", "raw": "Expressive"}
+{"id": "S13C1L3R0101", "raw": "Assertion"}
+{"id": "S13C1L4R0070", "raw": "Expressive"}
+{"id": "S13C1L4R0024", "raw": "Assertion"}
+{"id": "S13C1L3R0045", "raw": "Offer/Option"}
+{"id": "S13C1L5R0046", "raw": "Expressive"}
+{"id": "S13C1L5R0075", "raw": "Acknowledgement"}
+{"id": "S13C1L4R0020", "raw": "Speculation"}
+{"id": "S13C1L6R0032", "raw": "Directive"}
+{"id": "S13C1L2R0047", "raw": "Request for Information"}
+{"id": "S13C1L5R0092", "raw": "Request for Clarification"}
+{"id": "S13C1L1R0072", "raw": "Directive"}
+{"id": "S13C1L2R0078", "raw": "Acknowledgement"}
+{"id": "S15C3L5R0167", "raw": "Rejection"}
+{"id": "S15C1L4R0107", "raw": "Assertion"}
+{"id": "S15C3L5R0051", "raw": "Acknowledgement"}
+{"id": "S15C3L1R0239", "raw": "Assertion"}
+{"id": "S15C1L5R0140", "raw": "Directive"}
+{"id": "S15C1L4R0106", "raw": "Acknowledgement"}
+{"id": "S15C3L2R0022", "raw": "Offer/Option"}
+{"id": "S15C3L1R0067", "raw": "Commit"}
+{"id": "S15C3L3R0026", "raw": "Request for Clarification"}
+{"id": "S15C1L2R0017", "raw": "Assertion"}
+{"id": "S15C3L1R0150", "raw": "Assertion"}
+{"id": "S15C1L1R0075", "raw": "Expressive"}
+{"id": "S15C3L1R0094", "raw": "Request for Information"}
+{"id": "S15C3L5R0146", "raw": "Directive"}
+{"id": "S15C3L5R0076", "raw": "Expressive"}
+{"id": "S15C3L3R0199", "raw": "Expressive"}
+{"id": "S15C3L3R0239", "raw": "Acknowledgement"}
+{"id": "S15C3L3R0031", "raw": "Acknowledgement"}
+{"id": "S15C3L5R0083", "raw": "Acknowledgement"}
+{"id": "S15C3L4R0172", "raw": "Expressive"}
+{"id": "S16C1L4R0107", "raw": "Assertion"}
+{"id": "S16C1L4R0093", "raw": "Request for Information"}
+{"id": "S16C3L2R0027", "raw": "Request for Information"}
+{"id": "S16C1L4R0058", "raw": "Directive"}
+{"id": "S16C3L1R0063", "raw": "Assertion"}
+{"id": "S16C3L4R0012", "raw": "Expressive"}
+{"id": "S16C1L6R0084", "raw": "Acknowledgement"}
+{"id": "S16C3L5R0147", "raw": "Directive"}
+{"id": "S16C3L5R0101", "raw": "Acknowledgement"}
+{"id": "S16C1L1R0054", "raw": "Directive"}
+{"id": "S16C1L1R0177", "raw": "Assertion"}
+{"id": "S16C3L5R0091", "raw": "Directive"}
+{"id": "S16C3L3R0055", "raw": "Directive"}
+{"id": "S16C1L4R0011", "raw": "Request for Information"}
+{"id": "S16C1L4R0084", "raw": "Acknowledgement"}
+{"id": "S16C3L3R0097", "raw": "Speculation"}
+{"id": "S16C1L1R0036", "raw": "Acknowledgement"}
+{"id": "S16C3L1R0042", "raw": "Assertion"}
+{"id": "S16C1L4R0073", "raw": "Acknowledgement"}
+{"id": "S16C3L5R0073", "raw": "Assertion"}
+{"id": "S17C1L2R0039", "raw": "Request for Information"}
+{"id": "S17C1L4R0102", "raw": "Directive"}
+{"id": "S17C1L4R0193", "raw": "Assertion"}
+{"id": "S17C3L4R0008", "raw": "Request for Information"}
+{"id": "S17C1L6R0102", "raw": "Speculation"}
+{"id": "S17C3L1R0032", "raw": "Directive"}
+{"id": "S17C1L5R0009", "raw": "Acknowledgement"}
+{"id": "S17C1L3R0007", "raw": "Assertion"}
+{"id": "S17C1L4R0147", "raw": "Expressive"}
+{"id": "S17C1L4R0056", "raw": "Acknowledgement"}
+{"id": "S17C1L4R0131", "raw": "Rejection"}
+{"id": "S17C3L2R0049", "raw": "Acknowledgement"}
+{"id": "S17C3L3R0158", "raw": "Acknowledgement"}
+{"id": "S17C1L1R0033", "raw": "Request for Information"}
+{"id": "S17C1L6R0008", "raw": "Acknowledgement"}
+{"id": "S17C3L1R0045", "raw": "Acknowledgement"}
+{"id": "S17C1L3R0105", "raw": "Request for Clarification"}
+{"id": "S17C1L6R0036", "raw": "Expressive"}
+{"id": "S17C3L2R0082", "raw": "Acknowledgement"}
+{"id": "S17C1L3R0087", "raw": "Assertion"}
+{"id": "S18C1L2R0073", "raw": "Request for Information"}
+{"id": "S18C1L2R0035", "raw": "Speculation"}
+{"id": "S18C3L3R0030", "raw": "Assertion"}
+{"id": "S18C1L1R0194", "raw": "Acknowledgement"}
+{"id": "S18C1L4R0192", "raw": "Request for Information"}
+{"id": "S18C1L2R0125", "raw": "Expressive"}
+{"id": "S18C1L1R0135", "raw": "Assertion"}
+{"id": "S18C1L2R0029", "raw": "Acknowledgement"}
+{"id": "S18C1L4R0069", "raw": "Offer/Option"}
+{"id": "S18C1L5R0065", "raw": "Assertion"}
+{"id": "S18C1L6R0030", "raw": "Speculation"}
+{"id": "S18C1L4R0039", "raw": "Request for Clarification"}
+{"id": "S18C1L3R0203", "raw": "Expressive"}
+{"id": "S18C1L5R0156", "raw": "Assertion"}
+{"id": "S18C1L5R0015", "raw": "Assertion"}
+{"id": "S18C1L3R0057", "raw": "Expressive"}
+{"id": "S18C1L1R0147", "raw": "Request for Information"}
+{"id": "S18C1L3R0066", "raw": "Assertion"}
+{"id": "S18C3L2R0070", "raw": "Confirmation/Status Marker"}
+{"id": "S18C1L3R0034", "raw": "Speculation"}
+{"id": "S01C1L6R0050", "raw": "Request for Information"}
+{"id": "S01C1L6R0080", "raw": "Expressive"}
+{"id": "S01C1L2R0109", "raw": "Acknowledgement"}
+{"id": "S01C1L2R0031", "raw": "Acknowledgement"}
+{"id": "S01C1L6R0081", "raw": "Assertion"}
+{"id": "S01C1L2R0119", "raw": "Acknowledgement"}
+{"id": "S01C1L6R0019", "raw": "Assertion"}
+{"id": "S01C1L5R0014", "raw": "Request for Information"}
+{"id": "S01C1L2R0158", "raw": "Acknowledgement"}
+{"id": "S01C1L5R0050", "raw": "Acknowledgement"}
+{"id": "S01C1L6R0006", "raw": "Assertion"}
+{"id": "S01C1L5R0030", "raw": "Directive"}
+{"id": "S01C1L5R0097", "raw": "Acknowledgement"}
+{"id": "S01C1L2R0013", "raw": "Directive"}
+{"id": "S01C1L5R0027", "raw": "Directive"}
+{"id": "S01C1L2R0167", "raw": "Acknowledgement"}
+{"id": "S01C1L2R0067", "raw": "Expressive"}
+{"id": "S01C1L2R0112", "raw": "Speculation"}
+{"id": "S01C1L5R0081", "raw": "Expressive"}
+{"id": "S01C1L6R0088", "raw": "Confirmation/Status Marker"}
+{"id": "S02C1L2R0215", "raw": "Expressive"}
+{"id": "S02C1L2R0263", "raw": "Directive"}
+{"id": "S02C1L1R0044", "raw": "Assertion"}
+{"id": "S02C1L5R0168", "raw": "Expressive"}
+{"id": "S02C1L4R0244", "raw": "Acknowledgement"}
+{"id": "S02C1L5R0108", "raw": "Directive"}
+{"id": "S02C1L5R0139", "raw": "Request for Information"}
+{"id": "S02C1L2R0258", "raw": "Assertion"}
+{"id": "S02C1L2R0191", "raw": "Acknowledgement"}
+{"id": "S02C1L2R0097", "raw": "Confirmation/Status Marker"}
+{"id": "S02C1L5R0100", "raw": "Commit"}
+{"id": "S02C1L4R0202", "raw": "Acknowledgement"}
+{"id": "S02C1L4R0063", "raw": "Acknowledgement"}
+{"id": "S02C1L4R0015", "raw": "Expressive"}
+{"id": "S02C1L5R0045", "raw": "Offer/Option"}
+{"id": "S02C1L1R0207", "raw": "Offer/Option"}
+{"id": "S02C1L2R0072", "raw": "Directive"}
+{"id": "S02C1L4R0216", "raw": "Request for Clarification"}
+{"id": "S02C1L1R0222", "raw": "Acknowledgement"}
+{"id": "S02C1L4R0131", "raw": "Acknowledgement"}
+{"id": "S03C1L6R0021", "raw": "Rejection"}
+{"id": "S03C1L3R0119", "raw": "Expressive"}
+{"id": "S03C1L3R0144", "raw": "Expressive"}
+{"id": "S03C1L2R0056", "raw": "Offer/Option"}
+{"id": "S03C1L1R0115", "raw": "Directive"}
+{"id": "S03C1L2R0178", "raw": "Request for Clarification"}
+{"id": "S03C1L4R0033", "raw": "Expressive"}
+{"id": "S03C1L6R0014", "raw": "Assertion"}
+{"id": "S03C1L2R0030", "raw": "Acknowledgement"}
+{"id": "S03C1L5R0061", "raw": "Acknowledgement"}
+{"id": "S03C1L6R0063", "raw": "Directive"}
+{"id": "S03C1L1R0119", "raw": "Assertion"}
+{"id": "S03C1L6R0104", "raw": "Assertion"}
+{"id": "S03C1L2R0072", "raw": "Expressive"}
+{"id": "S03C1L2R0045", "raw": "Expressive"}
+{"id": "S03C1L2R0188", "raw": "Expressive"}
+{"id": "S03C1L4R0134", "raw": "Directive"}
+{"id": "S03C1L3R0288", "raw": "Expressive"}
+{"id": "S03C1L3R0216", "raw": "Expressive"}
+{"id": "S03C1L6R0027", "raw": "Speculation"}
+{"id": "S04C1L5R0018", "raw": "Assertion"}
+{"id": "S04C1L5R0007", "raw": "Offer/Option"}
+{"id": "S04C3L1R0059", "raw": "Acknowledgement"}
+{"id": "S04C3L1R0049", "raw": "Acknowledgement"}
+{"id": "S04C1L6R0078", "raw": "Assertion"}
+{"id": "S04C1L2R0018", "raw": "Directive"}
+{"id": "S04C1L6R0085", "raw": "Assertion"}
+{"id": "S04C1L3R0037", "raw": "Request for Information"}
+{"id": "S04C3L2R0031", "raw": "Acknowledgement"}
+{"id": "S04C1L6R0079", "raw": "Request for Clarification"}
+{"id": "S04C1L1R0014", "raw": "Expressive"}
+{"id": "S04C1L2R0024", "raw": "Request for Information"}
+{"id": "S04C1L4R0083", "raw": "Request for Clarification"}
+{"id": "S04C1L3R0024", "raw": "Assertion"}
+{"id": "S04C1L4R0027", "raw": "Acknowledgement"}
+{"id": "S04C1L6R0043", "raw": "Acknowledgement"}
+{"id": "S04C1L3R0091", "raw": "Acknowledgement"}
+{"id": "S04C1L3R0093", "raw": "Acknowledgement"}
+{"id": "S04C1L2R0051", "raw": "Request for Clarification"}
+{"id": "S04C1L6R0094", "raw": "Confirmation/Status Marker"}
+{"id": "S06C1L2R0134", "raw": "Acknowledgement"}
+{"id": "S06C1L1R0156", "raw": "Rejection"}
+{"id": "S06C1L5R0024", "raw": "Acknowledgement"}
+{"id": "S06C1L4R0172", "raw": "Expressive"}
+{"id": "S06C1L2R0142", "raw": "Acknowledgement"}
+{"id": "S06C1L4R0179", "raw": "Offer/Option"}
+{"id": "S06C1L4R0333", "raw": "Request for Information"}
+{"id": "S06C1L4R0264", "raw": "Expressive"}
+{"id": "S06C1L1R0081", "raw": "Request for Clarification"}
+{"id": "S06C1L4R0298", "raw": "Directive"}
+{"id": "S06C1L2R0140", "raw": "Rejection"}
+{"id": "S06C1L4R0124", "raw": "Directive"}
+{"id": "S06C1L5R0009", "raw": "Expressive"}
+{"id": "S06C1L4R0129", "raw": "Expressive"}
+{"id": "S06C1L3R0118", "raw": "Directive"}
+{"id": "S06C1L1R0049", "raw": "Directive"}
+{"id": "S06C1L1R0070", "raw": "Acknowledgement"}
+{"id": "S06C1L2R0066", "raw": "Directive"}
+{"id": "S06C1L5R0123", "raw": "Acknowledgement"}
+{"id": "S06C1L2R0062", "raw": "Expressive"}
+{"id": "S07C1L6R0139", "raw": "Acknowledgement"}
+{"id": "S07C1L6R0027", "raw": "Expressive"}
+{"id": "S07C1L6R0134", "raw": "Request for Information"}
+{"id": "S07C1L3R0190", "raw": "Acknowledgement"}
+{"id": "S07C1L3R0250", "raw": "Expressive"}
+{"id": "S07C1L4R0092", "raw": "Expressive"}
+{"id": "S07C1L1R0072", "raw": "Expressive"}
+{"id": "S07C1L2R0106", "raw": "Request for Information"}
+{"id": "S07C1L1R0182", "raw": "Expressive"}
+{"id": "S07C1L4R0143", "raw": "Request for Information"}
+{"id": "S07C1L3R0255", "raw": "Speculation"}
+{"id": "S07C1L3R0226", "raw": "Expressive"}
+{"id": "S07C1L4R0089", "raw": "Directive"}
+{"id": "S07C1L2R0054", "raw": "Assertion"}
+{"id": "S07C1L2R0085", "raw": "Assertion"}
+{"id": "S07C1L6R0144", "raw": "Acknowledgement"}
+{"id": "S07C1L3R0053", "raw": "Confirmation/Status Marker"}
+{"id": "S07C1L4R0181", "raw": "Assertion"}
+{"id": "S07C1L2R0087", "raw": "Request for Information"}
+{"id": "S07C1L1R0012", "raw": "Request for Information"}
+{"id": "S08C1L1R0015", "raw": "Assertion"}
+{"id": "S08C1L4R0057", "raw": "Request for Information"}
+{"id": "S08C3L1R0027", "raw": "Assertion"}
+{"id": "S08C1L2R0045", "raw": "Assertion"}
+{"id": "S08C1L4R0085", "raw": "Confirmation/Status Marker"}
+{"id": "S08C1L4R0204", "raw": "Expressive"}
+{"id": "S08C1L4R0021", "raw": "Request for Clarification"}
+{"id": "S08C1L3R0144", "raw": "Acknowledgement"}
+{"id": "S08C1L2R0044", "raw": "Request for Information"}
+{"id": "S08C1L3R0145", "raw": "Acknowledgement"}
+{"id": "S08C1L3R0118", "raw": "Assertion"}
+{"id": "S08C1L4R0119", "raw": "Acknowledgement"}
+{"id": "S08C3L1R0057", "raw": "Assertion"}
+{"id": "S08C3L1R0349", "raw": "Directive"}
+{"id": "S08C1L2R0077", "raw": "Assertion"}
+{"id": "S08C1L1R0009", "raw": "Request for Clarification"}
+{"id": "S08C1L4R0236", "raw": "Assertion"}
+{"id": "S08C1L2R0082", "raw": "Assertion"}
+{"id": "S08C3L1R0273", "raw": "Offer/Option"}
+{"id": "S08C3L1R0049", "raw": "Expressive"}
+{"id": "S09C1L3R0115", "raw": "Directive"}
+{"id": "S09C1L2R0189", "raw": "Acknowledgement"}
+{"id": "S09C3L4R0023", "raw": "Request for Clarification"}
+{"id": "S09C3L1R0055", "raw": "Expressive"}
+{"id": "S09C3L1R0327", "raw": "Commit"}
+{"id": "S09C1L2R0078", "raw": "Request for Information"}
+{"id": "S09C3L1R0220", "raw": "Directive"}
+{"id": "S09C3L1R0350", "raw": "Acknowledgement"}
+{"id": "S09C1L6R0135", "raw": "Acknowledgement"}
+{"id": "S09C3L4R0239", "raw": "Expressive"}
+{"id": "S09C3L3R0046", "raw": "Directive"}
+{"id": "S09C3L4R0044", "raw": "Speculation"}
+{"id": "S09C3L1R0115", "raw": "Offer/Option"}
+{"id": "S09C3L3R0211", "raw": "Expressive"}
+{"id": "S09C3L4R0152", "raw": "Directive"}
+{"id": "S09C3L1R0279", "raw": "Expressive"}
+{"id": "S09C3L1R0011", "raw": "Expressive"}
+{"id": "S09C1L6R0133", "raw": "Offer/Option"}
+{"id": "S09C1L4R0040", "raw": "Assertion"}
+{"id": "S09C1L1R0099", "raw": "Assertion"}
+{"id": "S10C1L1R0046", "raw": "Expressive"}
+{"id": "S10C3L1R0045", "raw": "Request for Information"}
+{"id": "S10C1L2R0099", "raw": "Assertion"}
+{"id": "S10C3L3R0007", "raw": "Directive"}
+{"id": "S10C1L4R0097", "raw": "Expressive"}
+{"id": "S10C1L4R0114", "raw": "Rejection"}
+{"id": "S10C1L4R0113", "raw": "Assertion"}
+{"id": "S10C1L1R0067", "raw": "Request for Information"}
+{"id": "S10C1L2R0072", "raw": "Assertion"}
+{"id": "S10C3L2R0041", "raw": "Offer/Option"}
+{"id": "S10C1L5R0065", "raw": "Expressive"}
+{"id": "S10C1L4R0133", "raw": "Request for Information"}
+{"id": "S10C3L2R0021", "raw": "Acknowledgement"}
+{"id": "S10C1L1R0038", "raw": "Expressive"}
+{"id": "S10C3L1R0200", "raw": "Expressive"}
+{"id": "S10C1L3R0044", "raw": "Acknowledgement"}
+{"id": "S10C3L1R0155", "raw": "Request for Information"}
+{"id": "S10C1L1R0023", "raw": "Request for Information"}
+{"id": "S10C1L1R0115", "raw": "Acknowledgement"}
+{"id": "S10C3L1R0068", "raw": "Acknowledgement"}
+{"id": "S11C3L2R0009", "raw": "Expressive"}
+{"id": "S11C3L1R0088", "raw": "Request for Information"}
+{"id": "S11C1L5R0043", "raw": "Acknowledgement"}
+{"id": "S11C1L6R0099", "raw": "Directive"}
+{"id": "S11C1L6R0039", "raw": "Expressive"}
+{"id": "S11C3L2R0112", "raw": "Acknowledgement"}
+{"id": "S11C3L1R0237", "raw": "Request for Information"}
+{"id": "S11C3L2R0123", "raw": "Request for Clarification"}
+{"id": "S11C1L2R0030", "raw": "Acknowledgement"}
+{"id": "S11C1L6R0094", "raw": "Assertion"}
+{"id": "S11C1L5R0049", "raw": "Expressive"}
+{"id": "S11C1L2R0026", "raw": "Assertion"}
+{"id": "S11C3L1R0223", "raw": "Expressive"}
+{"id": "S11C1L2R0092", "raw": "Expressive"}
+{"id": "S11C3L1R0164", "raw": "Acknowledgement"}
+{"id": "S11C3L2R0084", "raw": "Request for Clarification"}
+{"id": "S11C1L6R0027", "raw": "Directive"}
+{"id": "S11C3L1R0222", "raw": "Request for Clarification"}
+{"id": "S11C3L2R0239", "raw": "Request for Clarification"}
+{"id": "S11C1L6R0110", "raw": "Directive"}
+{"id": "S13C1L4R0056", "raw": "Speculation"}
+{"id": "S13C1L2R0054", "raw": "Speculation"}
+{"id": "S13C1L4R0064", "raw": "Assertion"}
+{"id": "S13C1L5R0095", "raw": "Assertion"}
+{"id": "S13C1L4R0042", "raw": "Assertion"}
+{"id": "S13C1L1R0015", "raw": "Directive"}
+{"id": "S13C1L4R0071", "raw": "Commit"}
+{"id": "S13C1L1R0057", "raw": "Expressive"}
+{"id": "S13C1L1R0080", "raw": "Acknowledgement"}
+{"id": "S13C1L1R0027", "raw": "Acknowledgement"}
+{"id": "S13C1L3R0088", "raw": "Assertion"}
+{"id": "S13C1L3R0122", "raw": "Expressive"}
+{"id": "S13C1L6R0020", "raw": "Expressive"}
+{"id": "S13C1L5R0055", "raw": "Offer/Option"}
+{"id": "S13C1L6R0035", "raw": "Request for Information"}
+{"id": "S13C1L1R0039", "raw": "Offer/Option"}
+{"id": "S13C1L6R0021", "raw": "Acknowledgement"}
+{"id": "S13C1L3R0009", "raw": "Assertion"}
+{"id": "S13C1L5R0077", "raw": "Acknowledgement"}
+{"id": "S13C1L6R0075", "raw": "Assertion"}
+{"id": "S15C3L3R0023", "raw": "Directive"}
+{"id": "S15C1L4R0070", "raw": "Expressive"}
+{"id": "S15C1L1R0051", "raw": "Acknowledgement"}
+{"id": "S15C3L3R0099", "raw": "Directive"}
+{"id": "S15C3L1R0165", "raw": "Acknowledgement"}
+{"id": "S15C3L2R0023", "raw": "Acknowledgement"}
+{"id": "S15C1L1R0061", "raw": "Acknowledgement"}
+{"id": "S15C1L6R0067", "raw": "Request for Information"}
+{"id": "S15C1L5R0130", "raw": "Acknowledgement"}
+{"id": "S15C3L1R0110", "raw": "Assertion"}
+{"id": "S15C1L3R0052", "raw": "Assertion"}
+{"id": "S15C3L2R0051", "raw": "Acknowledgement"}
+{"id": "S15C1L3R0122", "raw": "Confirmation/Status Marker"}
+{"id": "S15C3L3R0235", "raw": "Directive"}
+{"id": "S15C1L3R0109", "raw": "Assertion"}
+{"id": "S15C1L6R0079", "raw": "Rejection"}
+{"id": "S15C3L1R0217", "raw": "Assertion"}
+{"id": "S15C1L3R0015", "raw": "Acknowledgement"}
+{"id": "S15C1L2R0034", "raw": "Assertion"}
+{"id": "S15C3L5R0088", "raw": "Request for Information"}
+{"id": "S16C1L6R0091", "raw": "Acknowledgement"}
+{"id": "S16C3L4R0108", "raw": "Acknowledgement"}
+{"id": "S16C1L1R0140", "raw": "Directive"}
+{"id": "S16C3L4R0043", "raw": "Expressive"}
+{"id": "S16C1L1R0115", "raw": "Request for Information"}
+{"id": "S16C1L2R0015", "raw": "Acknowledgement"}
+{"id": "S16C1L1R0040", "raw": "Acknowledgement"}
+{"id": "S16C1L2R0074", "raw": "Expressive"}
+{"id": "S16C3L5R0044", "raw": "Directive"}
+{"id": "S16C3L1R0021", "raw": "Acknowledgement"}
+{"id": "S16C3L5R0190", "raw": "Acknowledgement"}
+{"id": "S16C3L5R0122", "raw": "Acknowledgement"}
+{"id": "S16C1L3R0009", "raw": "Assertion"}
+{"id": "S16C1L6R0008", "raw": "Acknowledgement"}
+{"id": "S16C3L5R0095", "raw": "Acknowledgement"}
+{"id": "S16C1L5R0010", "raw": "Acknowledgement"}
+{"id": "S16C3L4R0024", "raw": "Directive"}
+{"id": "S16C3L3R0037", "raw": "Rejection"}
+{"id": "S16C1L1R0137", "raw": "Directive"}
+{"id": "S16C3L4R0114", "raw": "Assertion"}
+{"id": "S17C1L4R0097", "raw": "Directive"}
+{"id": "S17C1L6R0120", "raw": "Acknowledgement"}
+{"id": "S17C1L6R0017", "raw": "Request for Information"}
+{"id": "S17C1L6R0028", "raw": "Expressive"}
+{"id": "S17C3L1R0157", "raw": "Assertion"}
+{"id": "S17C3L3R0148", "raw": "Directive"}
+{"id": "S17C3L1R0035", "raw": "Acknowledgement"}
+{"id": "S17C1L2R0071", "raw": "Acknowledgement"}
+{"id": "S17C1L1R0024", "raw": "Speculation"}
+{"id": "S17C1L4R0105", "raw": "Directive"}
+{"id": "S17C3L1R0044", "raw": "Directive"}
+{"id": "S17C1L6R0052", "raw": "Request for Information"}
+{"id": "S17C3L1R0211", "raw": "Request for Information"}
+{"id": "S17C1L4R0160", "raw": "Directive"}
+{"id": "S17C3L1R0050", "raw": "Acknowledgement"}
+{"id": "S17C3L2R0050", "raw": "Acknowledgement"}
+{"id": "S17C1L4R0110", "raw": "Acknowledgement"}
+{"id": "S17C3L1R0023", "raw": "Acknowledgement"}
+{"id": "S17C3L3R0078", "raw": "Speculation"}
+{"id": "S17C3L2R0071", "raw": "Acknowledgement"}
+{"id": "S18C1L4R0090", "raw": "Acknowledgement"}
+{"id": "S18C1L4R0171", "raw": "Expressive"}
+{"id": "S18C1L3R0098", "raw": "Expressive"}
+{"id": "S18C3L2R0068", "raw": "Rejection"}
+{"id": "S18C1L1R0163", "raw": "Acknowledgement"}
+{"id": "S18C3L2R0064", "raw": "Expressive"}
+{"id": "S18C1L3R0108", "raw": "Expressive"}
+{"id": "S18C1L2R0165", "raw": "Acknowledgement"}
+{"id": "S18C1L5R0168", "raw": "Acknowledgement"}
+{"id": "S18C3L2R0042", "raw": "Expressive"}
+{"id": "S18C1L4R0080", "raw": "Request for Information"}
+{"id": "S18C1L5R0177", "raw": "Assertion"}
+{"id": "S18C3L3R0136", "raw": "Expressive"}
+{"id": "S18C1L5R0084", "raw": "Acknowledgement"}
+{"id": "S18C1L4R0021", "raw": "Acknowledgement"}
+{"id": "S18C1L1R0074", "raw": "Expressive"}
+{"id": "S18C1L2R0015", "raw": "Expressive"}
+{"id": "S18C1L2R0176", "raw": "Assertion"}
+{"id": "S18C1L6R0061", "raw": "Acknowledgement"}
+{"id": "S18C1L2R0091", "raw": "Request for Information"}

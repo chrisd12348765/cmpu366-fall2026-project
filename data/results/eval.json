@@ -1,0 +1,43 @@
+{
+ "split": "eval",
+ "items": 600,
+ "scores": {
+  "majority (Expressive)": {
+   "macro-F1": 0.03404067197170645,
+   "accuracy": 0.25666666666666665,
+   "macro-F1, 5 words or fewer": 0.040106951871657755
+  },
+  "none": {
+   "macro-F1": 0.39920836198095966,
+   "accuracy": 0.53,
+   "macro-F1, 5 words or fewer": 0.38264618190108785
+  },
+  "true": {
+   "macro-F1": 0.475338061941722,
+   "accuracy": 0.5616666666666666,
+   "macro-F1, 5 words or fewer": 0.4931850445405906
+  },
+  "donor": {
+   "macro-F1": 0.3833340509586034,
+   "accuracy": 0.5133333333333333,
+   "macro-F1, 5 words or fewer": 0.3719346429859389
+  }
+ },
+ "differences": {
+  "true - none": {
+   "difference": 0.07612969996076235,
+   "CI low": 0.029347893800013406,
+   "CI high": 0.11422841024385948
+  },
+  "donor - none": {
+   "difference": -0.015874311022356258,
+   "CI low": -0.06452999534996456,
+   "CI high": 0.027158006666176966
+  },
+  "true - donor": {
+   "difference": 0.09200401098311861,
+   "CI low": 0.05943000107536397,
+   "CI high": 0.1136491346889057
+  }
+ }
+}
